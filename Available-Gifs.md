@@ -5,7 +5,9 @@ Emoji | Command
 ![](https://cdn.discordapp.com/attachments/379432139856412682/403281789130506260/cartmandagif.gif) | `-gif cartmandance`
 ![](https://cdn.discordapp.com/attachments/379432139856412682/403281790539792404/cartmaninvisiblegif.gif) | `-gif cartmaninvisible`
 ![](https://cdn.discordapp.com/attachments/379432139856412682/403236890003767308/3e327295ae5518d4dd6076a99891f2631bc0ebdf_128.gif) | `-gif cartmansmile`
+![](https://cdn.discordapp.com/attachments/379432139856412682/404397432881938448/iketrumpets.gif) | `-gif iketrumpet`
 ![](https://cdn.discordapp.com/attachments/379432139856412682/403281962057334794/kennydancegif.gif) | `-gif kennydance`
+![](https://cdn.discordapp.com/attachments/379432139856412682/404397468030205952/kylegiant.gif) | `-gif kylegiant`
 ![](https://cdn.discordapp.com/attachments/379432139856412682/403236896026656769/dce7da75fa93d5a56eb5d6b4b670efd20ba26c2f_128.gif) | `-gif kylethinking`
 ![](https://cdn.discordapp.com/attachments/379432139856412682/403281801537388554/meeemgif.gif) | `-gif meeem`
 ![](https://cdn.discordapp.com/attachments/379432139856412682/403281805299679233/nicegif.gif) | `-gif nice`
