@@ -1,6 +1,6 @@
 Emoji | Command
 --|--
-![](https://cdn.discordapp.com/attachments/379432139856412682/403281778804260864/buttersdancegif.gif) | `-gif butterdance`
+![](https://cdn.discordapp.com/attachments/379432139856412682/403281778804260864/buttersdancegif.gif) | `-gif buttersdance`
 ![](https://cdn.discordapp.com/attachments/379432139856412682/403281782104915978/buttersgunguf.gif) | `-gif buttersgun`
 ![](https://cdn.discordapp.com/attachments/379432139856412682/403281789130506260/cartmandagif.gif) | `-gif cartmandance`
 ![](https://cdn.discordapp.com/attachments/379432139856412682/403281790539792404/cartmaninvisiblegif.gif) | `-gif cartmaninvisible`
