@@ -6,7 +6,7 @@
 * **Chinese (Taiwan)** // *Tweek Tweak*
 * **Polish** // *Phinbella Flynn*
 * **Romanian** // *FoxReed*
-* **German** // *Kamui*
+* **German** // *Kamui, MrCartmanez90*
 * **Irish** // *Dragon1320*
 
 # Why should I translate?
