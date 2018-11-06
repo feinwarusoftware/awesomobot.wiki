@@ -53,3 +53,13 @@ You may find some translations that contain `**` or `*` around text. This is for
 As you can see, we reference Donald Trump and Kim Jon Un. We would like it if you took two of your political figures or people in your culture that you think would be appropriate to make fun of.
 
 Example: In Romanian, This has been changed to : `Klaus Iohannis şi Liviu Dragnea`
+
+### 3. MARKETPLACE_DESC
+We use the term `AWESOM-O's packing!`. We don't literally mean he is in a factory packing things, we mean AWESOM-O has a lot of features. So use whatever idiom or phrase you would use in your language to say he has a lot of things.
+
+### 4. Anything with ${js_variables} or <html></html>
+Please ignore these and translate the text around them, these are just for variables that are inserted into the language to make it flow better as not every language is the same.
+
+eg. For **PLAN_QUOTA**, translate what's in bold:
+
+**You are currently using** *<span class='feinwaru-text'>${quota.current}</span>* **of** *<span class='feinwaru-text'>${quota.total}</span>* **total servers included in your plan**
