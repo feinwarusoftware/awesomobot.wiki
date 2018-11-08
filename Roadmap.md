@@ -8,3 +8,5 @@
 * Added alternate names to Phone Destroyer cards
 * Added an embed with Phone Destroyer card stats
 * Shit and XP leaderboards for servers are now ordered correctly
+
+# Future Features
