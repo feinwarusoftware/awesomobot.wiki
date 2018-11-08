@@ -1,6 +1,6 @@
 # Changes and Fixes
 
-##3.0.2
+## 3.0.2
 * Added new font for profiles so most non-English characters load correctly
 * Fixed scaling of profile banner on the `-pf` command
 * Fixed levels, activity and shits
