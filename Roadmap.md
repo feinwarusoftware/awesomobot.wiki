@@ -1,3 +1,5 @@
+# Future Features
+
 # Changes and Fixes
 
 ## 3.0.2
@@ -9,4 +11,3 @@
 * Added an embed with Phone Destroyer card stats
 * Shit and XP leaderboards for servers are now ordered correctly
 
-# Future Features
