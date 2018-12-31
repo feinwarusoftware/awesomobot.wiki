@@ -3,7 +3,7 @@
 * **Spanish (Spain)** // *Mattheous*
 * **Portugese (Portugal)** // *Tweeno*
 * **French (France)** // *Dragon1320*
-* **Chinese (Taiwan)** // *Tweek Tweak*
+* **Chinese** // *Tweek Tweak*
 * **Polish** // *Phinbella Flynn*
 * **Romanian** // *FoxReed*
 * **German** // *Kamui, MrCartmanez90*
@@ -57,7 +57,7 @@ Example: In Romanian, This has been changed to : `Klaus Iohannis şi Liviu Dragn
 ### 3. MARKETPLACE_DESC
 We use the term `AWESOM-O's packing!`. We don't literally mean he is in a factory packing things, we mean AWESOM-O has a lot of features. So use whatever idiom or phrase you would use in your language to say he has a lot of things.
 
-### 4. Anything with ${js_variables} or <html></html>
+### 4. Anything with ${js_variables} or <html>
 Please ignore these and translate the text around them, these are just for variables that are inserted into the language to make it flow better as not every language is the same.
 
 eg. For **PLAN_QUOTA**, translate what's in bold:
